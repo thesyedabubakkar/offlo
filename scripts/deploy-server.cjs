@@ -5,8 +5,8 @@ const { execSync } = require('child_process');
 
 // 1. Load environment variables
 const envPath = path.resolve('.env');
-let deployKey = 'offlo_deploy_secure_prod_8f3a9e2c4d1b7';
-let deployUrl = 'https://offlo.techorbitpvt.com/api/deploy.php';
+let deployKey = process.env.OFFLO_DEPLOY_KEY || 'offlo_deploy_secure_prod_8f3a9e2c4d1b7';
+let deployUrl = process.env.OFFLO_DEPLOY_URL || 'https://offlo.techorbitpvt.com/api/deploy.php';
 
 if (fs.existsSync(envPath)) {
   const envContent = fs.readFileSync(envPath, 'utf8');
