@@ -1,0 +1,53 @@
+name: Daily SEO Blog Publisher & Auto-Deploy
+
+on:
+  schedule:
+    # 9:00 AM IST (Asia/Kolkata) is 3:30 AM UTC
+    - cron: '30 3 * * *'
+  workflow_dispatch: # Allows manual 1-click trigger directly from GitHub UI
+
+permissions:
+  contents: write
+
+jobs:
+  publish-and-deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci || npm install
+
+      - name: Install system zip utility
+        run: sudo apt-get update && sudo apt-get install -y zip
+
+      - name: Generate Daily SEO & AEO Blog Article
+        run: node scripts/generate-daily-blog.cjs
+
+      - name: Build & Deploy Live to Offlo Server
+        env:
+          OFFLO_DEPLOY_KEY: ${{ secrets.OFFLO_DEPLOY_KEY || 'offlo_deploy_secure_prod_8f3a9e2c4d1b7' }}
+          OFFLO_DEPLOY_URL: 'https://offlo.techorbitpvt.com/api/deploy.php'
+        run: npm run deploy:web
+
+      - name: Commit & Push New Articles to GitHub
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add public/blog/ public/sitemap.xml
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore(blog): auto-publish daily SEO article [skip ci]"
+            git push
+          fi
