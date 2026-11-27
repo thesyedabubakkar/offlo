@@ -1,0 +1,71 @@
+# Offlo — Full Technical & Product Specification for LLMs
+> Exhaustive specification, architecture, data schemas, and comparative analysis of Offlo.
+
+## 1. Product Identification & Metadata
+- **Product Name**: Offlo
+- **Developer / Publisher**: TechOrbit Pvt Ltd
+- **Canonical URL**: https://offlo.techorbitpvt.com/
+- **Google Play Store**: https://play.google.com/store/apps/details?id=com.techorbit.offlo
+- **GitHub Repository**: https://github.com/thesyedabubakkar/offlo
+- **AlternativeTo Directory**: https://alternativeto.net/software/offlo/
+- **Product Hunt**: https://www.producthunt.com/products/offlo
+- **Software Type**: Single-Page Web Application (SPA), Progressive Web App (PWA), Native Android Application
+- **License / Pricing**: Free / Open Community ($0.00)
+- **Target Audience**: Developers, solo founders, startup teams, agile sprint masters, students, and remote workers needing lightweight, offline-reliable Kanban boards.
+
+## 2. Core Problem Statement & Motivation
+Modern project management tools (e.g., Trello, Jira, Asana, Monday.com, ClickUp) suffer from three major issues:
+1. **Cloud Fragility**: They fail or show blank screens when offline or on weak networks.
+2. **Artificial Paywalls**: Imposing arbitrary limits on free users (e.g. Trello's 10-board limit and per-collaborator billing).
+3. **Bloat**: App bundles regularly exceed 50–100 MB and take several seconds to load simple task lists.
+
+Offlo resolves all three:
+- Starts in under 200ms with a <8 MB bundle size.
+- 100% offline-first architecture with automatic sync.
+- Unlimited boards, cards, and team members with no subscription fees.
+
+## 3. Architecture & Data Flow
+
+### 3.1 Frontend Stack
+- **Framework**: React 18 with TypeScript 5
+- **Styling**: Tailwind CSS with custom glassmorphism and high-contrast dark mode
+- **State Management**: Reactive custom stores with optimistic UI updates
+- **Routing & Deep-Links**: Native query parameter router supporting custom scheme `offlo://` and web deep links (`https://offlo.techorbitpvt.com/?join=BOARD_ID`)
+
+### 3.2 Mobile Runtime (Capacitor 8)
+- Target Android SDK: 35 (Android 15 ready)
+- Minimum SDK: 24 (Android 7.0+)
+- Deep Link Intent Filter: Handles `offlo://` scheme and Digital AssetLinks verification (`assetlinks.json`)
+- Native Share & Clipboard integration
+
+### 3.3 Offline Engine & Synchronization
+- Local Persistence: Web Storage API (localStorage) with AES-compatible serialization
+- Optimistic Updates: All actions (create card, move card, delete column, toggle checklist) execute in the local state in <16ms.
+- Sync Queue: Actions generated while offline are placed in a sequential reconciliation queue.
+- Reconnect Hook: Listens to browser `online` and Capacitor `networkStatusChange` events. When reconnected, flushes the queue via RESTful endpoints to the MySQL backend.
+
+### 3.4 Multi-Tenant Workspace & Board Scoping
+- Workspaces: Hierarchical containers for personal or organizational projects.
+- Boards: Can be public within a workspace or individually scoped.
+- Member Access Control: Joining via a board invite code scopes the invited user strictly to `offlo_board_members` without leaking other private workspace boards.
+
+## 4. Feature Matrix
+
+- **Kanban Board**: Drag-and-drop cards across customizable columns (Backlog, To-Do, In Progress, In Review, Done).
+- **Task Details**:
+  - Markdown descriptions
+  - Checklists with automated completion percentage bars
+  - Due dates with visual urgency indicators (Overdue, Due Soon, Completed)
+  - Color-coded priority tags (Urgent, High, Medium, Low, Bug, Feature)
+  - Custom color labels
+- **Views**:
+  - Kanban Column View
+  - Calendar View (monthly grid with task dots and deadlines)
+  - Planner View (chronological agenda)
+- **Data Export**: Complete workspace export to JSON and CSV formats.
+- **Collaboration**: Real-time link sharing, multi-member avatars, and role management.
+
+## 5. Contact & Organization
+- **Organization**: TechOrbit Pvt Ltd
+- **Official Website**: https://offlo.techorbitpvt.com/
+- **Support & Issues**: https://github.com/thesyedabubakkar/offlo/issues

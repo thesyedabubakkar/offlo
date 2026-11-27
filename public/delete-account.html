@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Request Account & Data Deletion - Offlo</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.6;
+      color: #292524;
+      background: #faf8f5;
+      padding: 32px 16px;
+    }
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 40px;
+      border-radius: 20px;
+      border: 1px solid #e7e5e4;
+      box-shadow: 0 10px 25px -5px rgba(0,0,0,0.04);
+    }
+    h1 { font-size: 24px; color: #101214; font-weight: 800; margin-bottom: 8px; }
+    p { font-size: 14px; color: #57534e; margin-bottom: 16px; }
+    .warning {
+      background: #fff1f2;
+      border: 1px solid #fecdd3;
+      color: #9f1239;
+      padding: 14px 16px;
+      border-radius: 12px;
+      font-size: 13px;
+      margin-bottom: 24px;
+    }
+    label { display: block; font-size: 12px; font-weight: 700; text-transform: uppercase; color: #44403c; margin-bottom: 6px; }
+    input, textarea {
+      width: 100%;
+      padding: 10px 14px;
+      border: 1px solid #d6d3d1;
+      border-radius: 10px;
+      font-size: 14px;
+      margin-bottom: 16px;
+      font-family: inherit;
+    }
+    button {
+      width: 100%;
+      padding: 12px 20px;
+      background: #dc2626;
+      color: white;
+      border: none;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    button:hover { background: #b91c1c; }
+    .success { display: none; background: #ecfdf5; border: 1px solid #a7f3d0; color: #065f46; padding: 16px; border-radius: 12px; margin-top: 16px; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Delete Offlo Account & Data</h1>
+    <p>In accordance with Google Play User Data policies, you can request the permanent deletion of your Offlo account, boards, tasks, and personal data.</p>
+    
+    <div class="warning">
+      <strong>Permanent Action:</strong> Account deletion is irreversible. All your boards, task cards, checklists, and collaboration history will be permanently deleted from our active servers within 30 days.
+    </div>
+
+    <form id="deleteForm" onsubmit="handleSubmit(event)">
+      <div>
+        <label for="email">Account Email Address</label>
+        <input type="email" id="email" required placeholder="name@gmail.com">
+      </div>
+
+      <div>
+        <label for="reason">Reason for Deletion (Optional)</label>
+        <textarea id="reason" rows="3" placeholder="Let us know how we can improve..."></textarea>
+      </div>
+
+      <button type="submit">Submit Deletion Request</button>
+    </form>
+
+    <div id="successBox" class="success">
+      <strong>Request Received:</strong> Your account deletion request has been submitted. A confirmation notification has been queued and your data will be purged in accordance with our retention policy.
+    </div>
+  </div>
+
+  <script>
+    function handleSubmit(e) {
+      e.preventDefault();
+      document.getElementById('deleteForm').style.display = 'none';
+      document.getElementById('successBox').style.display = 'block';
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.techorbit.offlo",
+      "sha256_cert_fingerprints": [
+        "87:87:37:D0:2E:2A:85:C5:61:EF:F4:1B:B6:E5:83:C4:FB:E7:D8:70:2B:75:E0:A7:3E:11:09:1F:E2:86:FF:36",
+        "4D:E5:98:AA:A5:33:09:33:8D:EE:72:81:EC:90:1A:B6:9F:13:C3:52:8B:49:AE:F0:CA:C6:F3:FE:F4:B8:B6:64",
+        "F5:90:2D:46:C8:9C:AB:27:D3:25:72:19:17:D6:89:62:42:81:3C:13:2E:85:A1:F3:41:82:27:46:27:0F:C6:3E",
+        "7F:4F:4E:F0:88:6A:59:28:29:6D:A4:93:C2:D4:94:C3:C2:16:D6:AF:72:71:99:89:CD:D6:2A:6C:52:A5:C9:4A",
+        "40:E5:98:AA:A5:33:09:33:8D:EE:72:81:EC:90:1A:B6:9F:13:C3:52:B8:49:AE:F0:CA:C6:F3:FE:F4:BB:B6:64",
+        "F5:90:2D:46:C8:9C:AB:27:D3:25:72:19:17:DE:89:62:42:B1:3C:13:2E:85:A1:F3:41:82:27:46:27:0F:C6:3E",
+        "7F:4F:4E:F8:88:6A:59:20:29:6D:A4:93:C2:D4:94:C9:C2:16:06:AF:72:71:99:89:CB:D6:2A:6C:B2:AB:C9:4A"
+      ]
+    }
+  }
+]

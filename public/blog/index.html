@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Offlo Engineering & Architecture Blog | Local-First & Agile Systems</title>
+  <meta name="description" content="Technical perspectives on local-first software, offline-first Kanban architecture, and agile sprint execution by the Offlo engineering team.">
+  <link rel="canonical" href="https://offlo.techorbitpvt.com/blog">
+  <meta name="theme-color" content="#0a0c10">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://offlo.techorbitpvt.com/blog">
+  <meta property="og:title" content="Offlo Engineering & Architecture Blog">
+  <meta property="og:description" content="Technical perspectives on local-first software and agile execution.">
+  <meta property="og:image" content="https://offlo.techorbitpvt.com/icons/feature-graphic.png">
+
+  <!-- Typography & Styling -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body { font-family: 'Inter', -apple-system, sans-serif; background-color: #0a0c10; color: #94a3b8; -webkit-font-smoothing: antialiased; }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+    .border-subtle { border-color: #1e2430; }
+    .bg-surface { background-color: #0f131a; }
+  </style>
+</head>
+<body class="selection:bg-blue-600 selection:text-white">
+
+  <!-- Header -->
+  <header class="border-b border-subtle bg-[#0a0c10]/95 backdrop-blur sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="/" class="flex items-center gap-3">
+        <img src="/icons/icon-192.png" alt="Offlo" class="w-7 h-7 rounded-md object-cover">
+        <span class="text-sm font-semibold tracking-tight text-white">Offlo</span>
+      </a>
+      <div class="flex items-center gap-4">
+        <a href="/" class="text-xs font-medium px-3.5 py-1.5 rounded bg-white text-slate-900 hover:bg-slate-100 transition font-semibold">
+          Open App
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-6 pt-16 pb-24">
+    <div class="max-w-2xl mb-12">
+      <span class="text-xs font-mono text-blue-400 uppercase tracking-widest block mb-2">Editorial Publications</span>
+      <h1 class="text-3xl sm:text-4xl font-bold text-white tracking-tight mb-3">
+        The Offlo Engineering Blog
+      </h1>
+      <p class="text-sm text-slate-400 leading-relaxed">
+        Technical analyses and perspectives on local-first persistence, offline architecture, and agile software development.
+      </p>
+    </div>
+
+    <!-- 100% Clickable Articles Grid with Rich Media Covers -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      
+    <a href="/blog/why-offline-first-kanban-matters-in-2026" class="block group rounded-xl border border-subtle bg-surface hover:border-slate-600 transition overflow-hidden shadow-lg flex flex-col justify-between">
+      <div>
+        <!-- Card Cover Image -->
+        <div class="relative w-full h-48 overflow-hidden bg-black border-b border-subtle">
+          <img src="/screenshots/playstore/playstore-screenshot-4.png" alt="Why Offline-First Architecture Matters for Developer Tooling in 2026" class="w-full h-full object-cover object-top opacity-85 group-hover:opacity-100 group-hover:scale-105 transition duration-300">
+          <div class="absolute top-3 left-3">
+            <span class="text-[10px] font-mono font-semibold px-2.5 py-1 rounded bg-[#0a0c10]/90 border border-subtle text-white uppercase tracking-wider backdrop-blur">
+              Architecture
+            </span>
+          </div>
+          <div class="absolute bottom-3 right-3">
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-black/80 text-slate-300 backdrop-blur">
+              5 min read
+            </span>
+          </div>
+        </div>
+
+        <!-- Content Body -->
+        <div class="p-5">
+          <h2 class="text-base font-bold text-white group-hover:text-blue-400 transition mb-2 leading-snug">
+            Why Offline-First Architecture Matters for Developer Tooling in 2026
+          </h2>
+          <p class="text-xs text-slate-400 line-clamp-2 leading-relaxed">
+            Cloud dependency introduces latency and network fragility. How local-first task architecture eliminates network waiting time.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card Footer with explicitly clickable link cue -->
+      <div class="px-5 py-3 border-t border-subtle flex items-center justify-between text-xs text-slate-500 font-mono bg-[#0c0f15]">
+        <span>TechOrbit Engineering Team</span>
+        <span class="text-blue-400 font-semibold group-hover:translate-x-1 transition flex items-center gap-1">
+          <span>Read Article</span>
+          <span>→</span>
+        </span>
+      </div>
+    </a>
+  
+
+    <a href="/blog/trello-free-tier-limitations-and-how-to-migrate" class="block group rounded-xl border border-subtle bg-surface hover:border-slate-600 transition overflow-hidden shadow-lg flex flex-col justify-between">
+      <div>
+        <!-- Card Cover Image -->
+        <div class="relative w-full h-48 overflow-hidden bg-black border-b border-subtle">
+          <img src="/screenshots/playstore/playstore-screenshot-2.png" alt="Trello Free Tier Limitations: A Technical Breakdown for Growing Teams" class="w-full h-full object-cover object-top opacity-85 group-hover:opacity-100 group-hover:scale-105 transition duration-300">
+          <div class="absolute top-3 left-3">
+            <span class="text-[10px] font-mono font-semibold px-2.5 py-1 rounded bg-[#0a0c10]/90 border border-subtle text-white uppercase tracking-wider backdrop-blur">
+              Productivity
+            </span>
+          </div>
+          <div class="absolute bottom-3 right-3">
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-black/80 text-slate-300 backdrop-blur">
+              6 min read
+            </span>
+          </div>
+        </div>
+
+        <!-- Content Body -->
+        <div class="p-5">
+          <h2 class="text-base font-bold text-white group-hover:text-blue-400 transition mb-2 leading-snug">
+            Trello Free Tier Limitations: A Technical Breakdown for Growing Teams
+          </h2>
+          <p class="text-xs text-slate-400 line-clamp-2 leading-relaxed">
+            Analyzing workspace caps, per-collaborator fees, and how to migrate your boards to an unrestricted offline alternative.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card Footer with explicitly clickable link cue -->
+      <div class="px-5 py-3 border-t border-subtle flex items-center justify-between text-xs text-slate-500 font-mono bg-[#0c0f15]">
+        <span>Syed Abubakkar</span>
+        <span class="text-blue-400 font-semibold group-hover:translate-x-1 transition flex items-center gap-1">
+          <span>Read Article</span>
+          <span>→</span>
+        </span>
+      </div>
+    </a>
+  
+
+    <a href="/blog/how-to-run-agile-sprints-without-jira-bloat" class="block group rounded-xl border border-subtle bg-surface hover:border-slate-600 transition overflow-hidden shadow-lg flex flex-col justify-between">
+      <div>
+        <!-- Card Cover Image -->
+        <div class="relative w-full h-48 overflow-hidden bg-black border-b border-subtle">
+          <img src="/screenshots/playstore/playstore-screenshot-5.png" alt="How to Run Lean Agile Sprints Without Jira Administrative Overhead" class="w-full h-full object-cover object-top opacity-85 group-hover:opacity-100 group-hover:scale-105 transition duration-300">
+          <div class="absolute top-3 left-3">
+            <span class="text-[10px] font-mono font-semibold px-2.5 py-1 rounded bg-[#0a0c10]/90 border border-subtle text-white uppercase tracking-wider backdrop-blur">
+              Agile & Scrum
+            </span>
+          </div>
+          <div class="absolute bottom-3 right-3">
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-black/80 text-slate-300 backdrop-blur">
+              7 min read
+            </span>
+          </div>
+        </div>
+
+        <!-- Content Body -->
+        <div class="p-5">
+          <h2 class="text-base font-bold text-white group-hover:text-blue-400 transition mb-2 leading-snug">
+            How to Run Lean Agile Sprints Without Jira Administrative Overhead
+          </h2>
+          <p class="text-xs text-slate-400 line-clamp-2 leading-relaxed">
+            A pragmatic framework for backlog grooming, sprint planning, and daily retrospectives using a focused Kanban board.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card Footer with explicitly clickable link cue -->
+      <div class="px-5 py-3 border-t border-subtle flex items-center justify-between text-xs text-slate-500 font-mono bg-[#0c0f15]">
+        <span>Agile Engineering Team</span>
+        <span class="text-blue-400 font-semibold group-hover:translate-x-1 transition flex items-center gap-1">
+          <span>Read Article</span>
+          <span>→</span>
+        </span>
+      </div>
+    </a>
+  
+    </div>
+  </main>
+
+  <footer class="border-t border-subtle bg-[#07090d] py-12 text-xs text-slate-500 text-center">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <span>© 2026 TechOrbit Pvt Ltd. Built for high-velocity software engineering.</span>
+      <div class="flex items-center gap-6">
+        <a href="/" class="hover:text-slate-300">Web App</a>
+        <a href="/trello-alternative" class="hover:text-slate-300">Trello Alternative</a>
+        <a href="/offline-kanban" class="hover:text-slate-300">Offline Architecture</a>
+        <a href="/agile-sprint-planner" class="hover:text-slate-300">Sprint Planner</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

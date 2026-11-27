@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agile Sprint Planner & Task Board for Engineering Teams | Offlo</title>
+  <meta name="description" content="A fast, 100% offline-ready sprint planner and Kanban board for development teams. Zero setup friction, unlimited collaborators, and no per-seat pricing.">
+  <link rel="canonical" href="https://offlo.techorbitpvt.com/agile-sprint-planner">
+  <meta name="theme-color" content="#0a0c10">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://offlo.techorbitpvt.com/agile-sprint-planner">
+  <meta property="og:title" content="Agile Sprint Planner & Task Board | Offlo">
+  <meta property="og:description" content="Fast, offline-ready agile sprint planner for teams who value speed over administrative overhead.">
+  <meta property="og:image" content="https://offlo.techorbitpvt.com/icons/feature-graphic.png">
+
+  <!-- Typography & Styling -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #0a0c10;
+      color: #94a3b8;
+      -webkit-font-smoothing: antialiased;
+    }
+    .font-mono {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .border-subtle {
+      border-color: #1e2430;
+    }
+    .bg-surface {
+      background-color: #0f131a;
+    }
+    .bg-surface-elevated {
+      background-color: #151a24;
+    }
+  </style>
+
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Offlo Agile Sprint Planner",
+        "applicationCategory": "ProjectManagementApplication",
+        "operatingSystem": "Android, Web, macOS, Windows",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "url": "https://offlo.techorbitpvt.com/agile-sprint-planner",
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.techorbit.offlo"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://offlo.techorbitpvt.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Agile Sprint Planner", "item": "https://offlo.techorbitpvt.com/agile-sprint-planner" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="selection:bg-blue-600 selection:text-white">
+
+  <!-- Minimalist Header -->
+  <header class="border-b border-subtle bg-[#0a0c10]/95 backdrop-blur sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-8">
+        <a href="/" class="flex items-center gap-3">
+          <img src="/icons/icon-192.png" alt="Offlo" class="w-7 h-7 rounded-md object-cover">
+          <span class="text-sm font-semibold tracking-tight text-white">Offlo</span>
+        </a>
+        <nav class="hidden md:flex items-center gap-6 text-xs font-medium text-slate-400">
+          <a href="/trello-alternative" class="hover:text-white transition">Trello Alternative</a>
+          <a href="/offline-kanban" class="hover:text-white transition">Offline Architecture</a>
+          <a href="/agile-sprint-planner" class="text-white font-semibold">Sprint Planner</a>
+          <a href="/blog" class="hover:text-white transition">Blog</a>
+        </nav>
+      </div>
+
+      <div class="flex items-center gap-4">
+        <a href="https://github.com/thesyedabubakkar/offlo" target="_blank" class="text-xs text-slate-400 hover:text-white transition hidden sm:inline-flex items-center gap-1.5 font-mono">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          <span>GitHub</span>
+        </a>
+        <a href="/" class="text-xs font-medium px-3.5 py-1.5 rounded bg-white text-slate-900 hover:bg-slate-100 transition font-sans font-semibold">
+          Open App
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Editorial Hero Section -->
+  <main class="max-w-6xl mx-auto px-6 pt-16 pb-24">
+    
+    <div class="max-w-3xl mb-12">
+      <div class="inline-flex items-center gap-2 text-xs font-mono text-slate-400 uppercase tracking-widest mb-4">
+        <span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span>
+        <span>Developer-First Agile Tooling</span>
+      </div>
+      <h1 class="text-3xl sm:text-5xl font-bold tracking-tight text-white leading-tight mb-6">
+        A fast, offline-ready sprint board. <br class="hidden sm:inline">
+        Without the administrative weight.
+      </h1>
+      <p class="text-base sm:text-lg text-slate-400 leading-relaxed max-w-2xl">
+        Most project tracking software was designed for managers, not developers. Offlo provides a focused sprint canvas that opens instantly, works anywhere without internet, and never charges per seat.
+      </p>
+
+      <div class="flex flex-wrap items-center gap-4 mt-8">
+        <a href="/" class="px-5 py-2.5 rounded bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold tracking-wide transition">
+          Launch Sprint Board
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=com.techorbit.offlo" target="_blank" class="px-5 py-2.5 rounded border border-subtle bg-surface hover:bg-surface-elevated text-slate-300 text-xs font-semibold transition flex items-center gap-2">
+          <span>Google Play Store</span>
+          <span class="text-[10px] font-mono text-slate-500">&lt;8 MB</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Authentic Product Screenshot Mockup in Clean Frame -->
+    <div class="rounded-xl border border-subtle bg-surface p-2 shadow-2xl mb-24">
+      <div class="flex items-center justify-between px-3 py-2 border-b border-subtle text-[11px] font-mono text-slate-500">
+        <div class="flex items-center gap-1.5">
+          <span class="w-2.5 h-2.5 rounded-full bg-[#2a303c]"></span>
+          <span class="w-2.5 h-2.5 rounded-full bg-[#2a303c]"></span>
+          <span class="w-2.5 h-2.5 rounded-full bg-[#2a303c]"></span>
+          <span class="ml-2 text-slate-400">app.offlo.com — Sprint & Calendar View</span>
+        </div>
+        <span class="text-emerald-400 text-[10px]">Local-First Engine: Online</span>
+      </div>
+      <div class="overflow-hidden rounded-lg bg-black">
+        <img src="/screenshots/playstore/playstore-screenshot-5.png" alt="Offlo Sprint & Calendar Planner Interface" class="w-full h-auto object-cover opacity-95">
+      </div>
+    </div>
+
+    <!-- Section 1: The Core Architecture Problem -->
+    <div class="border-t border-subtle pt-16 mb-24">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-12">
+        <div class="md:col-span-5">
+          <span class="text-xs font-mono text-blue-400 uppercase tracking-widest block mb-2">01 / The Problem</span>
+          <h2 class="text-2xl font-bold text-white tracking-tight mb-4">Why Jira and legacy trackers slow teams down</h2>
+          <p class="text-sm text-slate-400 leading-relaxed mb-4">
+            Legacy sprint tools are built around heavy remote database transactions. Every card drag triggers complex permission checks, custom workflow triggers, and background recalculations.
+          </p>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            The result is a sluggish interface that takes seconds to respond, fails completely on spotty Wi-Fi, and charges escalating fees for every contributor added.
+          </p>
+        </div>
+
+        <div class="md:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <div class="p-6 rounded-lg border border-subtle bg-surface">
+            <h3 class="text-sm font-semibold text-white mb-2">Network Latency</h3>
+            <p class="text-xs text-slate-400 leading-relaxed">
+              Traditional tools block user interaction while awaiting server acknowledgments. Offlo renders updates locally in under 16ms before queueing sync.
+            </p>
+          </div>
+          <div class="p-6 rounded-lg border border-subtle bg-surface">
+            <h3 class="text-sm font-semibold text-white mb-2">Per-Seat Billing Friction</h3>
+            <p class="text-xs text-slate-400 leading-relaxed">
+              Paying $10 to $14 per month per user discourages inviting contractors, designers, or external reviewers. Offlo has zero seat limits.
+            </p>
+          </div>
+          <div class="p-6 rounded-lg border border-subtle bg-surface">
+            <h3 class="text-sm font-semibold text-white mb-2">Zero Offline Capability</h3>
+            <p class="text-xs text-slate-400 leading-relaxed">
+              Losing connectivity on a commute or flight stops work entirely. Offlo caches the full workspace locally for complete read/write access.
+            </p>
+          </div>
+          <div class="p-6 rounded-lg border border-subtle bg-surface">
+            <h3 class="text-sm font-semibold text-white mb-2">Configuration Bloat</h3>
+            <p class="text-xs text-slate-400 leading-relaxed">
+              Hours spent configuring issue types and permission schemes that could be spent shipping code. Offlo requires zero configuration.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 2: Concrete Engineering Specifications -->
+    <div class="border-t border-subtle pt-16 mb-24">
+      <div class="max-w-2xl mb-12">
+        <span class="text-xs font-mono text-blue-400 uppercase tracking-widest block mb-2">02 / Architecture</span>
+        <h2 class="text-2xl font-bold text-white tracking-tight mb-4">Built on local-first engineering principles</h2>
+        <p class="text-sm text-slate-400 leading-relaxed">
+          Offlo treats local device storage as the primary data store rather than a temporary cache.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-lg border border-subtle bg-surface">
+          <div class="text-xs font-mono text-slate-500 mb-2">PERSISTENCE</div>
+          <h3 class="text-base font-semibold text-white mb-2">Encrypted Local Queue</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            All card movements, column edits, and task checklists are written immediately to local Web Storage with automatic sequential transaction queueing.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-lg border border-subtle bg-surface">
+          <div class="text-xs font-mono text-slate-500 mb-2">RECONCILIATION</div>
+          <h3 class="text-base font-semibold text-white mb-2">Conflict-Free Sync</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            When internet connectivity is restored, the client pushes queued mutations to the MySQL backend without UI freezes or modal conflict errors.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-lg border border-subtle bg-surface">
+          <div class="text-xs font-mono text-slate-500 mb-2">DEEP INTEGRATION</div>
+          <h3 class="text-base font-semibold text-white mb-2">Native OS Interceptors</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Shared workspace links open natively inside the installed Android app via Android AssetLinks verification, bypassing browser wrappers entirely.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 3: Honest Comparison Table -->
+    <div class="border-t border-subtle pt-16 mb-24">
+      <div class="max-w-2xl mb-8">
+        <span class="text-xs font-mono text-blue-400 uppercase tracking-widest block mb-2">03 / Comparison</span>
+        <h2 class="text-2xl font-bold text-white tracking-tight mb-2">Technical Feature Comparison</h2>
+        <p class="text-sm text-slate-400">Accurate, verifiable data between Offlo and standard alternatives.</p>
+      </div>
+
+      <div class="rounded-lg border border-subtle bg-surface overflow-x-auto">
+        <table class="w-full text-left text-xs">
+          <thead>
+            <tr class="border-b border-subtle bg-[#121620] text-slate-400 font-mono">
+              <th class="p-4 font-semibold">Capability</th>
+              <th class="p-4 font-semibold text-white">Offlo</th>
+              <th class="p-4 font-semibold">Jira Free</th>
+              <th class="p-4 font-semibold">Trello Free</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-subtle">
+            <tr>
+              <td class="p-4 font-medium text-slate-300">Offline Read & Write</td>
+              <td class="p-4 text-emerald-400 font-semibold">100% Full Functionality</td>
+              <td class="p-4 text-slate-400">Unavailable</td>
+              <td class="p-4 text-slate-400">Read-only / Unreliable</td>
+            </tr>
+            <tr>
+              <td class="p-4 font-medium text-slate-300">Maximum Collaborators</td>
+              <td class="p-4 text-emerald-400 font-semibold">Unlimited</td>
+              <td class="p-4 text-slate-400">10 Users</td>
+              <td class="p-4 text-slate-400">10 Users</td>
+            </tr>
+            <tr>
+              <td class="p-4 font-medium text-slate-300">Maximum Boards</td>
+              <td class="p-4 text-emerald-400 font-semibold">Unlimited</td>
+              <td class="p-4 text-slate-400">Limited to 1 Site</td>
+              <td class="p-4 text-slate-400">10 Boards per Workspace</td>
+            </tr>
+            <tr>
+              <td class="p-4 font-medium text-slate-300">Android App Download Size</td>
+              <td class="p-4 text-emerald-400 font-semibold">7.13 MB</td>
+              <td class="p-4 text-slate-400">~68 MB</td>
+              <td class="p-4 text-slate-400">~42 MB</td>
+            </tr>
+            <tr>
+              <td class="p-4 font-medium text-slate-300">Data Portability</td>
+              <td class="p-4 text-emerald-400 font-semibold">Instant JSON / CSV Export</td>
+              <td class="p-4 text-slate-400">Complex XML Export</td>
+              <td class="p-4 text-slate-400">JSON (Single Board)</td>
+            </tr>
+            <tr>
+              <td class="p-4 font-medium text-slate-300">Cost</td>
+              <td class="p-4 text-emerald-400 font-semibold">Free ($0.00)</td>
+              <td class="p-4 text-slate-400">Free up to 10 ($7.75+/mo after)</td>
+              <td class="p-4 text-slate-400">Free up to 10 ($5+/mo after)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Section 4: Straightforward Action Box -->
+    <div class="rounded-xl border border-subtle bg-surface p-8 sm:p-12 text-center">
+      <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight mb-3">
+        Try Offlo in your browser right now.
+      </h2>
+      <p class="text-sm text-slate-400 max-w-lg mx-auto mb-8">
+        No account creation required to test the interface. Workspaces are preserved directly in your browser.
+      </p>
+      <div class="flex flex-wrap items-center justify-center gap-4">
+        <a href="/" class="px-6 py-2.5 rounded bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold tracking-wide transition">
+          Open Web App
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=com.techorbit.offlo" target="_blank" class="px-6 py-2.5 rounded border border-subtle bg-surface-elevated hover:bg-[#1a202c] text-slate-300 text-xs font-semibold transition">
+          Download for Android
+        </a>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Clean Minimalist Footer -->
+  <footer class="border-t border-subtle bg-[#07090d] py-12 text-xs text-slate-500">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>
+        <span>© 2026 TechOrbit Pvt Ltd. Offlo is an independent software tool.</span>
+      </div>
+      <div class="flex items-center gap-6">
+        <a href="/" class="hover:text-slate-300 transition">Web App</a>
+        <a href="/trello-alternative" class="hover:text-slate-300 transition">Trello Alternative</a>
+        <a href="/offline-kanban" class="hover:text-slate-300 transition">Offline Architecture</a>
+        <a href="/blog" class="hover:text-slate-300 transition">Blog</a>
+        <a href="/privacy.html" class="hover:text-slate-300 transition">Privacy</a>
+        <a href="/terms.html" class="hover:text-slate-300 transition">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

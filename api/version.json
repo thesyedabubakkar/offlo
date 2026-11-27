@@ -1,0 +1,19 @@
+{
+  "success": true,
+  "latestVersionCode": 28,
+  "latestVersionName": "1.0.3",
+  "minSupportedVersionCode": 1,
+  "releaseDate": "2026-11-19",
+  "title": "Offlo Update 1.0.3 🚀",
+  "description": "Mobile card composer keyboard layout improvements, workspace display fixes, and collaboration updates.",
+  "releaseHighlights": [
+    "Mobile Composer Upgrade: Auto-dock clearance and direct action buttons when soft keyboard is open",
+    "Display Stability: Fixed workspace display issue and optimized React render cycle",
+    "Google Play In-App Updates: Update directly inside Offlo without leaving the app",
+    "Real-time Workspace & Board Collaboration: Instant auto-enrollment for invited members",
+    "100% Offline Task Management: Add, edit, and move cards even with zero connectivity"
+  ],
+  "playStoreUrl": "https://play.google.com/store/apps/details?id=com.techorbit.offlo",
+  "webUrl": "https://offlo.techorbitpvt.com",
+  "forceUpdate": false
+}

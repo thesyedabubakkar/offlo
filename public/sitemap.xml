@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  
+  <!-- Main Web App -->
+  <url>
+    <loc>https://offlo.techorbitpvt.com/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://offlo.techorbitpvt.com/icons/feature-graphic.png</image:loc>
+      <image:title>Offlo - 100% Offline-First Kanban Board and Agile Task Manager</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://offlo.techorbitpvt.com/icons/icon-512.png</image:loc>
+      <image:title>Offlo App Icon</image:title>
+    </image:image>
+  </url>
+
+  <!-- Keyword-Targeted Landing Pages -->
+  <url>
+    <loc>https://offlo.techorbitpvt.com/trello-alternative</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://offlo.techorbitpvt.com/offline-kanban</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://offlo.techorbitpvt.com/agile-sprint-planner</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Blog Hub & Daily Articles -->
+  <url>
+    <loc>https://offlo.techorbitpvt.com/blog</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://offlo.techorbitpvt.com/blog/why-offline-first-kanban-matters-in-2026</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://offlo.techorbitpvt.com/blog/trello-free-tier-limitations-and-how-to-migrate</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://offlo.techorbitpvt.com/blog/how-to-run-agile-sprints-without-jira-bloat</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- AI Crawler Standards -->
+  <url>
+    <loc>https://offlo.techorbitpvt.com/llms.txt</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://offlo.techorbitpvt.com/llms-full.txt</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Compliance -->
+  <url>
+    <loc>https://offlo.techorbitpvt.com/privacy.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://offlo.techorbitpvt.com/terms.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+</urlset>

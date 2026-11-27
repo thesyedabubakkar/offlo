@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+/* Custom sleek scrollbar for horizontal board and list cards */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.custom-card-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.custom-card-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-card-scroll::-webkit-scrollbar-thumb {
+  background: rgba(150, 150, 150, 0.3);
+  border-radius: 3px;
+}
+.custom-card-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(150, 150, 150, 0.5);
+}
+
+::selection {
+  background-color: rgba(59, 130, 246, 0.45);
+  color: #ffffff;
+}
+
+/* Native App & Safe Area Optimizations */
+:root {
+  --sat: env(safe-area-inset-top, 0px);
+  --sab: env(safe-area-inset-bottom, 0px);
+  --sal: env(safe-area-inset-left, 0px);
+  --sar: env(safe-area-inset-right, 0px);
+}
+
+html, body {
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+}
+
+.overscroll-contain {
+  overscroll-behavior: contain;
+}
+
+.pt-safe {
+  padding-top: max(0px, env(safe-area-inset-top));
+}
+
+.pb-safe {
+  padding-bottom: max(0px, env(safe-area-inset-bottom));
+}
+
+.pl-safe {
+  padding-left: max(0px, env(safe-area-inset-left));
+}
+
+.pr-safe {
+  padding-right: max(0px, env(safe-area-inset-right));
+}
+
+/* Allow text selection in inputs and editable areas */
+input, textarea, [contenteditable="true"], .selectable-text {
+  -webkit-user-select: text !important;
+  user-select: text !important;
+}
+
+/* Native smooth momentum scrolling */
+.smooth-momentum-scroll {
+  -webkit-overflow-scrolling: touch;
+}
+
+

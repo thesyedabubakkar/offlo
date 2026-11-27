@@ -1,0 +1,68 @@
+# Offlo Shared Hosting Apache Configuration (serverbyt.in)
+Options -MultiViews
+RewriteEngine On
+
+# Allow direct access to PHP API endpoints and Android App Links .well-known
+RewriteRule ^api/ - [L]
+RewriteRule ^\.well-known/ - [L]
+
+# Serve assetlinks.json with proper application/json MIME type
+<IfModule mod_headers.c>
+  <Files "assetlinks.json">
+    Header set Content-Type "application/json"
+    Header set Access-Control-Allow-Origin "*"
+  </Files>
+</IfModule>
+
+# Clean URLs for SEO & AEO Keyword Landing Pages
+RewriteRule ^trello-alternative/?$ trello-alternative.html [L]
+RewriteRule ^offline-kanban/?$ offline-kanban.html [L]
+RewriteRule ^agile-sprint-planner/?$ agile-sprint-planner.html [L]
+
+# Blog Hub & Article Clean URLs (prevent recursion loops)
+RewriteRule ^blog/?$ blog/index.html [L]
+RewriteCond %{REQUEST_URI} !\.html$
+RewriteRule ^blog/([^/]+)/?$ blog/$1.html [L]
+
+# Map legacy /dist/ paths to root (for installed desktop PWA apps and legacy bookmarks)
+RewriteRule ^dist/assets/(.*)$ assets/$1 [L]
+RewriteRule ^dist/icons/(.*)$ icons/$1 [L]
+RewriteRule ^dist/screenshots/(.*)$ screenshots/$1 [L]
+RewriteRule ^dist/api/(.*)$ api/$1 [L]
+RewriteRule ^dist/manifest\.(webmanifest|json)$ manifest.$1 [L]
+RewriteRule ^dist/sw\.js$ sw.js [L]
+RewriteRule ^dist/favicon\.(svg|png)$ favicon.$1 [L]
+RewriteRule ^dist/?$ index.html [L]
+
+# If the requested file or directory exists, serve it directly
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Otherwise, redirect all requests to index.html for React SPA
+RewriteRule ^ index.html [L]
+
+# Security Headers (Favored by Search & AI Ranking Algorithms)
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set X-Frame-Options "SAMEORIGIN"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  Header set Permissions-Policy "geolocation=(), camera=(), microphone=()"
+</IfModule>
+
+# Gzip Compression
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript application/javascript application/json
+</IfModule>
+
+# Caching for static assets
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpg "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/gif "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+</IfModule>

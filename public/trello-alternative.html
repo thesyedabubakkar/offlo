@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Free, Offline-First Trello Alternative with Unlimited Boards | Offlo</title>
+  <meta name="description" content="Offlo is a fast, 100% offline-ready Kanban board for individuals and teams. Unlimited boards, unlimited collaborators, and zero subscription paywalls.">
+  <link rel="canonical" href="https://offlo.techorbitpvt.com/trello-alternative">
+  <meta name="theme-color" content="#0a0c10">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://offlo.techorbitpvt.com/trello-alternative">
+  <meta property="og:title" content="A Free, Offline-First Trello Alternative | Offlo">
+  <meta property="og:description" content="Unlimited boards, unlimited team members, and true offline reliability without per-seat paywalls.">
+  <meta property="og:image" content="https://offlo.techorbitpvt.com/icons/feature-graphic.png">
+
+  <!-- Typography & Styling -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #0a0c10;
+      color: #94a3b8;
+      -webkit-font-smoothing: antialiased;
+    }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+    .border-subtle { border-color: #1e2430; }
+    .bg-surface { background-color: #0f131a; }
+    .bg-surface-elevated { background-color: #151a24; }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Offlo Trello Alternative",
+        "applicationCategory": "ProjectManagementApplication",
+        "operatingSystem": "Android, Web, Windows, macOS",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "url": "https://offlo.techorbitpvt.com/trello-alternative"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://offlo.techorbitpvt.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Trello Alternative", "item": "https://offlo.techorbitpvt.com/trello-alternative" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="selection:bg-blue-600 selection:text-white">
+
+  <!-- Header -->
+  <header class="border-b border-subtle bg-[#0a0c10]/95 backdrop-blur sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-8">
+        <a href="/" class="flex items-center gap-3">
+          <img src="/icons/icon-192.png" alt="Offlo" class="w-7 h-7 rounded-md object-cover">
+          <span class="text-sm font-semibold tracking-tight text-white">Offlo</span>
+        </a>
+        <nav class="hidden md:flex items-center gap-6 text-xs font-medium text-slate-400">
+          <a href="/trello-alternative" class="text-white font-semibold">Trello Alternative</a>
+          <a href="/offline-kanban" class="hover:text-white transition">Offline Architecture</a>
+          <a href="/agile-sprint-planner" class="hover:text-white transition">Sprint Planner</a>
+          <a href="/blog" class="hover:text-white transition">Blog</a>
+        </nav>
+      </div>
+
+      <div class="flex items-center gap-4">
+        <a href="https://github.com/thesyedabubakkar/offlo" target="_blank" class="text-xs text-slate-400 hover:text-white transition hidden sm:inline-flex items-center gap-1.5 font-mono">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          <span>GitHub</span>
+        </a>
+        <a href="/" class="text-xs font-medium px-3.5 py-1.5 rounded bg-white text-slate-900 hover:bg-slate-100 transition font-sans font-semibold">
+          Open App
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main class="max-w-6xl mx-auto px-6 pt-16 pb-24">
+    <div class="max-w-3xl mb-12">
+      <div class="inline-flex items-center gap-2 text-xs font-mono text-slate-400 uppercase tracking-widest mb-4">
+        <span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span>
+        <span>Independent Task Management</span>
+      </div>
+      <h1 class="text-3xl sm:text-5xl font-bold tracking-tight text-white leading-tight mb-6">
+        A genuine free alternative to Trello. <br class="hidden sm:inline">
+        No board caps, no per-user fees.
+      </h1>
+      <p class="text-base sm:text-lg text-slate-400 leading-relaxed max-w-2xl">
+        Trello capped free workspaces at 10 boards and introduced monthly per-collaborator fees. Offlo was built to offer true offline Kanban with unlimited boards and team members.
+      </p>
+
+      <div class="flex flex-wrap items-center gap-4 mt-8">
+        <a href="/" class="px-5 py-2.5 rounded bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold tracking-wide transition">
+          Open Web App
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=com.techorbit.offlo" target="_blank" class="px-5 py-2.5 rounded border border-subtle bg-surface hover:bg-surface-elevated text-slate-300 text-xs font-semibold transition flex items-center gap-2">
+          <span>Google Play Store</span>
+          <span class="text-[10px] font-mono text-slate-500">&lt;8 MB</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Real Product Screenshot Frame -->
+    <div class="rounded-xl border border-subtle bg-surface p-2 shadow-2xl mb-24">
+      <div class="flex items-center justify-between px-3 py-2 border-b border-subtle text-[11px] font-mono text-slate-500">
+        <div class="flex items-center gap-1.5">
+          <span class="w-2.5 h-2.5 rounded-full bg-[#2a303c]"></span>
+          <span class="w-2.5 h-2.5 rounded-full bg-[#2a303c]"></span>
+          <span class="w-2.5 h-2.5 rounded-full bg-[#2a303c]"></span>
+          <span class="ml-2 text-slate-400">app.offlo.com — Visual Kanban Columns</span>
+        </div>
+        <span class="text-emerald-400 text-[10px]">Zero Network Dependency</span>
+      </div>
+      <div class="overflow-hidden rounded-lg bg-black">
+        <img src="/screenshots/playstore/playstore-screenshot-2.png" alt="Offlo Kanban Board Interface" class="w-full h-auto object-cover opacity-95">
+      </div>
+    </div>
+
+    <!-- Comparison Table -->
+    <div class="border-t border-subtle pt-16 mb-24">
+      <div class="max-w-2xl mb-8">
+        <span class="text-xs font-mono text-blue-400 uppercase tracking-widest block mb-2">01 / Comparison</span>
+        <h2 class="text-2xl font-bold text-white tracking-tight mb-2">Offlo vs Trello Free & Standard</h2>
+        <p class="text-sm text-slate-400">A direct, factual comparison of features and limitations.</p>
+      </div>
+
+      <div class="rounded-lg border border-subtle bg-surface overflow-x-auto">
+        <table class="w-full text-left text-xs">
+          <thead>
+            <tr class="border-b border-subtle bg-[#121620] text-slate-400 font-mono">
+              <th class="p-4 font-semibold">Feature</th>
+              <th class="p-4 font-semibold text-white">Offlo</th>
+              <th class="p-4 font-semibold">Trello Free</th>
+              <th class="p-4 font-semibold">Trello Standard</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-subtle">
+            <tr>
+              <td class="p-4 font-medium text-slate-300">Offline Functionality</td>
+              <td class="p-4 text-emerald-400 font-semibold">100% Offline-First</td>
+              <td class="p-4 text-slate-400">Read-only / Unreliable</td>
+              <td class="p-4 text-slate-400">Requires constant connection</td>
+            </tr>
+            <tr>
+              <td class="p-4 font-medium text-slate-300">Free Board Limit</td>
+              <td class="p-4 text-emerald-400 font-semibold">Unlimited Boards</td>
+              <td class="p-4 text-slate-400">Capped at 10 boards</td>
+              <td class="p-4 text-slate-300">Unlimited</td>
+            </tr>
+            <tr>
+              <td class="p-4 font-medium text-slate-300">Collaborator Limit</td>
+              <td class="p-4 text-emerald-400 font-semibold">Unlimited Free Members</td>
+              <td class="p-4 text-slate-400">Capped at 10 users</td>
+              <td class="p-4 text-slate-300">$5/user/month</td>
+            </tr>
+            <tr>
+              <td class="p-4 font-medium text-slate-300">Android App Download Size</td>
+              <td class="p-4 text-emerald-400 font-semibold">7.13 MB</td>
+              <td class="p-4 text-slate-400">~42 MB</td>
+              <td class="p-4 text-slate-400">~42 MB</td>
+            </tr>
+            <tr>
+              <td class="p-4 font-medium text-slate-300">Calendar & Timeline Views</td>
+              <td class="p-4 text-emerald-400 font-semibold">Included Free</td>
+              <td class="p-4 text-slate-400">Unavailable</td>
+              <td class="p-4 text-slate-400">Requires Premium ($10/user)</td>
+            </tr>
+            <tr>
+              <td class="p-4 font-medium text-slate-300">Cost</td>
+              <td class="p-4 text-emerald-400 font-semibold">Free ($0.00)</td>
+              <td class="p-4 text-slate-400">Free (Restricted)</td>
+              <td class="p-4 text-slate-400">$60 / user / year</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Editorial Feature Breakdown -->
+    <div class="border-t border-subtle pt-16 mb-24 grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div>
+        <h3 class="text-base font-semibold text-white mb-2">True Offline-First Architecture</h3>
+        <p class="text-xs text-slate-400 leading-relaxed">
+          Offlo caches your entire workspace in local device memory. Create cards, rearrange columns, and set deadlines on flights or in subways. Changes sync cleanly once reconnected.
+        </p>
+      </div>
+      <div>
+        <h3 class="text-base font-semibold text-white mb-2">Zero Per-Seat Billing</h3>
+        <p class="text-xs text-slate-400 leading-relaxed">
+          Invite developers, freelancers, and clients without monitoring user counts. We believe basic visual collaboration should not be gated behind monthly per-seat invoices.
+        </p>
+      </div>
+      <div>
+        <h3 class="text-base font-semibold text-white mb-2">Lightweight Footprint</h3>
+        <p class="text-xs text-slate-400 leading-relaxed">
+          At under 8 MB on Android and near-instant load times on web, Offlo respects device storage, battery life, and system resources.
+        </p>
+      </div>
+    </div>
+
+    <!-- Action Box -->
+    <div class="rounded-xl border border-subtle bg-surface p-8 sm:p-12 text-center">
+      <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight mb-3">
+        Start organizing with zero restrictions.
+      </h2>
+      <p class="text-sm text-slate-400 max-w-lg mx-auto mb-8">
+        Try Offlo in your browser right now without signing up, or download the lightweight Android app.
+      </p>
+      <div class="flex flex-wrap items-center justify-center gap-4">
+        <a href="/" class="px-6 py-2.5 rounded bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold tracking-wide transition">
+          Launch Web App
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=com.techorbit.offlo" target="_blank" class="px-6 py-2.5 rounded border border-subtle bg-surface-elevated hover:bg-[#1a202c] text-slate-300 text-xs font-semibold transition">
+          Download Android App
+        </a>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-subtle bg-[#07090d] py-12 text-xs text-slate-500">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>
+        <span>© 2026 TechOrbit Pvt Ltd. Offlo is not affiliated with Trello or Atlassian.</span>
+      </div>
+      <div class="flex items-center gap-6">
+        <a href="/" class="hover:text-slate-300 transition">Web App</a>
+        <a href="/trello-alternative" class="hover:text-slate-300 transition">Trello Alternative</a>
+        <a href="/offline-kanban" class="hover:text-slate-300 transition">Offline Architecture</a>
+        <a href="/blog" class="hover:text-slate-300 transition">Blog</a>
+        <a href="/privacy.html" class="hover:text-slate-300 transition">Privacy</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
