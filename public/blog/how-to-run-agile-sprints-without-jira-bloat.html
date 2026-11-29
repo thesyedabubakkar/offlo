@@ -15,6 +15,38 @@
   <meta property="og:title" content="How to Run Lean Agile Sprints Without Jira Administrative Overhead">
   <meta property="og:description" content="How engineering squads use lightweight Kanban boards and offline planners to run high-velocity sprints without Jira complexity.">
   <meta property="og:image" content="https://offlo.techorbitpvt.com/screenshots/playstore/playstore-screenshot-5.png">
+  <meta property="article:published_time" content="2026-11-26T09:00:00Z">
+  <meta property="article:author" content="Agile Engineering Team">
+
+  <!-- Schema.org BlogPosting -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "How to Run Lean Agile Sprints Without Jira Administrative Overhead",
+    "description": "How engineering squads use lightweight Kanban boards and offline planners to run high-velocity sprints without Jira complexity.",
+    "image": "https://offlo.techorbitpvt.com/screenshots/playstore/playstore-screenshot-5.png",
+    "datePublished": "2026-11-26T09:00:00Z",
+    "dateModified": "2026-11-26T09:00:00Z",
+    "author": {
+      "@type": "Organization",
+      "name": "Agile Engineering Team",
+      "url": "https://offlo.techorbitpvt.com"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Offlo",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://offlo.techorbitpvt.com/icons/icon-512.png"
+      }
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://offlo.techorbitpvt.com/blog/how-to-run-agile-sprints-without-jira-bloat"
+    }
+  }
+  </script>
 
   <!-- Typography & Styling -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -28,93 +60,72 @@
     .font-mono { font-family: 'JetBrains Mono', monospace; }
     .border-subtle { border-color: #1e2430; }
     .bg-surface { background-color: #0f131a; }
-    .bg-surface-elevated { background-color: #151a24; }
-    .prose h2 { font-size: 1.5rem; font-weight: 700; color: #ffffff; margin-top: 2.5rem; margin-bottom: 1rem; letter-spacing: -0.02em; }
-    .prose p { color: #94a3b8; font-size: 1rem; line-height: 1.8; margin-bottom: 1.35rem; }
-    .prose ul, .prose ol { color: #94a3b8; margin-bottom: 1.35rem; padding-left: 1.25rem; font-size: 1rem; }
-    .prose li { margin-bottom: 0.5rem; line-height: 1.7; }
-    .prose strong { color: #ffffff; font-weight: 600; }
-    .prose em { color: #cbd5e1; }
+    .prose-editorial h2 { color: #ffffff; font-size: 1.35rem; font-weight: 700; margin-top: 2.2rem; margin-bottom: 0.85rem; letter-spacing: -0.015em; }
+    .prose-editorial p { margin-bottom: 1.25rem; line-height: 1.75; font-size: 0.95rem; }
+    .prose-editorial ul, .prose-editorial ol { margin-bottom: 1.25rem; padding-left: 1.5rem; font-size: 0.95rem; line-height: 1.75; }
+    .prose-editorial ul { list-style-type: disc; }
+    .prose-editorial ol { list-style-type: decimal; }
+    .prose-editorial li { margin-bottom: 0.5rem; }
+    .prose-editorial strong { color: #f1f5f9; font-weight: 600; }
   </style>
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BlogPosting",
-    "headline": "How to Run Lean Agile Sprints Without Jira Administrative Overhead",
-    "description": "How engineering squads use lightweight Kanban boards and offline planners to run high-velocity sprints without Jira complexity.",
-    "image": "https://offlo.techorbitpvt.com/screenshots/playstore/playstore-screenshot-5.png",
-    "datePublished": "2026-11-26T08:00:00+00:00",
-    "dateModified": "2026-11-26T08:00:00+00:00",
-    "author": { "@type": "Person", "name": "Agile Engineering Team" },
-    "publisher": { "@type": "Organization", "name": "TechOrbit Pvt Ltd" },
-    "mainEntityOfPage": "https://offlo.techorbitpvt.com/blog/how-to-run-agile-sprints-without-jira-bloat"
-  }
-  </script>
 </head>
 <body class="selection:bg-blue-600 selection:text-white">
 
   <!-- Header -->
   <header class="border-b border-subtle bg-[#0a0c10]/95 backdrop-blur sticky top-0 z-50">
     <div class="max-w-4xl mx-auto px-6 h-16 flex items-center justify-between">
-      <a href="/" class="flex items-center gap-3">
-        <img src="/icons/icon-192.png" alt="Offlo" class="w-7 h-7 rounded-md object-cover">
-        <span class="text-sm font-semibold tracking-tight text-white">Offlo</span>
-      </a>
-      <div class="flex items-center gap-6">
-        <a href="/blog" class="text-xs font-medium text-slate-400 hover:text-white transition flex items-center gap-1">
-          <span>←</span>
-          <span>Back to Articles</span>
+      <div class="flex items-center gap-3">
+        <a href="/" class="flex items-center gap-2.5">
+          <img src="/icons/icon-192.png" alt="Offlo" class="w-7 h-7 rounded-md object-cover">
+          <span class="text-sm font-semibold tracking-tight text-white">Offlo</span>
         </a>
-        <a href="/" class="text-xs font-medium px-3.5 py-1.5 rounded bg-white text-slate-900 hover:bg-slate-100 transition font-semibold">
-          Open App
+        <span class="text-slate-600 text-xs">/</span>
+        <a href="/blog" class="text-xs font-mono text-slate-400 hover:text-white transition">Blog</a>
+      </div>
+      <div class="flex items-center gap-3">
+        <a href="https://play.google.com/store/apps/details?id=com.techorbitpvt.offlo" target="_blank" rel="noopener" class="text-xs font-medium px-3 py-1.5 rounded bg-blue-600 hover:bg-blue-500 text-white transition font-mono">
+          Get Android App
         </a>
       </div>
     </div>
   </header>
 
-  <main class="max-w-3xl mx-auto px-6 pt-16 pb-24">
-    <!-- Meta Pill -->
-    <div class="mb-8">
-      <div class="flex items-center gap-2 text-xs font-mono text-slate-500 uppercase tracking-wider mb-4">
-        <span class="text-blue-400 font-semibold">Agile & Scrum</span>
-        <span>•</span>
-        <span>7 min read</span>
-        <span>•</span>
-        <span>2026-11-26</span>
-      </div>
-      <h1 class="text-2xl sm:text-4xl font-bold text-white tracking-tight leading-tight mb-4">
-        How to Run Lean Agile Sprints Without Jira Administrative Overhead
-      </h1>
-      <p class="text-base sm:text-lg text-slate-400 leading-relaxed mb-6">
-        A pragmatic framework for backlog grooming, sprint planning, and daily retrospectives using a focused Kanban board.
-      </p>
+  <main class="max-w-3xl mx-auto px-6 pt-12 pb-24">
+    <!-- Meta Info -->
+    <div class="flex items-center gap-3 text-xs font-mono text-slate-500 mb-4">
+      <span class="px-2 py-0.5 rounded bg-blue-950/60 text-blue-400 border border-blue-800/40 font-semibold">Agile & Scrum</span>
+      <span>•</span>
+      <time datetime="2026-11-26">2026-11-26</time>
+      <span>•</span>
+      <span>7 min read</span>
+    </div>
 
-      <!-- Author Card -->
-      <div class="flex items-center gap-3 pt-6 border-t border-subtle">
-        <div class="w-9 h-9 rounded-full bg-surface-elevated border border-subtle flex items-center justify-center text-xs font-bold text-white font-mono">
-          TO
-        </div>
-        <div>
-          <div class="text-xs font-semibold text-white">Agile Engineering Team</div>
-          <div class="text-[11px] text-slate-500">DevOps & Agile Practices</div>
-        </div>
+    <!-- Title & Subtitle -->
+    <h1 class="text-2xl sm:text-4xl font-bold text-white tracking-tight leading-tight mb-4">
+      How to Run Lean Agile Sprints Without Jira Administrative Overhead
+    </h1>
+    <p class="text-base sm:text-lg text-slate-400 leading-relaxed mb-8">
+      A pragmatic framework for backlog grooming, sprint planning, and daily retrospectives using a focused Kanban board.
+    </p>
+
+    <!-- Author Bio -->
+    <div class="p-4 rounded-xl border border-subtle bg-surface flex items-center gap-3.5 mb-10">
+      <div class="w-10 h-10 rounded-full bg-blue-600/20 border border-blue-500/30 flex items-center justify-center text-blue-400 font-bold text-sm">
+        A
+      </div>
+      <div>
+        <div class="text-xs font-semibold text-white">Agile Engineering Team</div>
+        <div class="text-[11px] font-mono text-slate-400">DevOps & Agile Practices • Offlo Core Team</div>
       </div>
     </div>
 
-    <!-- Featured Cover Image Frame -->
-    <div class="my-8 rounded-xl border border-subtle bg-surface p-2 shadow-2xl overflow-hidden">
-      <div class="px-3 py-2 border-b border-subtle text-[11px] font-mono text-slate-500 flex items-center justify-between">
-        <span>Featured Interface Capture</span>
-        <span class="text-emerald-400">Offline Ready</span>
+    <!-- Executive Takeaways -->
+    <div class="p-5 rounded-xl border border-blue-900/30 bg-blue-950/15 mb-10">
+      <div class="text-[11px] font-mono uppercase tracking-wider text-blue-400 font-bold mb-3 flex items-center gap-2">
+        <span>⚡</span>
+        <span>Executive Summary & Key Takeaways</span>
       </div>
-      <img src="/screenshots/playstore/playstore-screenshot-5.png" alt="How to Run Lean Agile Sprints Without Jira Administrative Overhead" class="w-full h-auto rounded-lg">
-    </div>
-
-    <!-- Executive Takeaways Box -->
-    <div class="my-8 p-5 rounded-lg border border-subtle bg-surface-elevated">
-      <div class="text-xs font-mono font-bold text-white uppercase tracking-wider mb-3">Key Engineering Takeaways</div>
-      <ul class="space-y-1">
+      <ul class="mb-0">
         <li class="flex items-start gap-2.5 text-xs text-slate-300 leading-relaxed mb-2"><span class="text-blue-400 font-bold">✓</span><span>Complex issue trackers consume hours in configuration and permission setups.</span></li>
 <li class="flex items-start gap-2.5 text-xs text-slate-300 leading-relaxed mb-2"><span class="text-blue-400 font-bold">✓</span><span>A lean 4-column sprint board keeps team velocity high and transparent.</span></li>
 <li class="flex items-start gap-2.5 text-xs text-slate-300 leading-relaxed mb-2"><span class="text-blue-400 font-bold">✓</span><span>Switching between Kanban and Calendar views simplifies milestone planning.</span></li>
@@ -122,8 +133,8 @@
       </ul>
     </div>
 
-    <!-- Article Content -->
-    <article class="prose max-w-none pt-2 border-t border-subtle">
+    <!-- Main Content -->
+    <article class="prose-editorial">
       
       <h2>The Problem of Jira Fatigue</h2>
       <p>In many software organizations, the issue tracker has become a full-time administrative burden. Complex workflow diagrams, required custom fields, and slow page loads waste hours of engineering time every sprint cycle.</p>
@@ -138,53 +149,35 @@
       </div>
 
       <h2>A 4-Column Lean Sprint Layout</h2>
-      <p>High-velocity teams typically require only four distinct status columns:</p>
-      <ol>
-        <li><strong>Backlog:</strong> Stories and bug reports prioritized for the active cycle.</li>
-        <li><strong>In Progress:</strong> Active work with strict work-in-progress (WIP) limits.</li>
-        <li><strong>Code Review:</strong> Pull Requests awaiting review from peers.</li>
-        <li><strong>Done:</strong> Deployed to production and verified.</li>
-      </ol>
-      <p>Offlo is designed specifically around this lean workflow: instant card counters, clean priority badges, and an integrated calendar view to monitor delivery dates without administrative bloat.</p>
-
-      <h2>Team Collaboration Without Seat Penalties</h2>
-      <p>When you invite developers, designers, or external QA testers to a sprint board, Offlo provides isolated access scoped strictly to that board. Invited members see their assigned tasks and progress without gaining access to other private workspace projects.</p>
-
-      <div class="my-8 rounded-xl border border-subtle bg-surface p-2 overflow-hidden shadow-xl">
-        <div class="px-3 py-2 border-b border-subtle text-[11px] font-mono text-slate-500 flex items-center justify-between">
-          <span>Figure 2: Multi-User Collaboration & Granular Permissions</span>
-          <span class="text-emerald-400">Unlimited Seats</span>
-        </div>
-        <img src="/screenshots/playstore/playstore-screenshot-6.png" alt="Team Collaboration in Offlo" class="w-full h-auto rounded-lg">
-      </div>
+      <p>High-velocity teams typically require only four distinct status columns: Backlog, In Progress, Code Review, and Done. Offlo is designed around this exact lean workflow with instant column counters and calendar milestones.</p>
     
     </article>
 
-    <!-- Product Action Box -->
-    <div class="mt-16 p-8 rounded-xl border border-subtle bg-surface text-center">
-      <h3 class="text-lg font-bold text-white mb-2">Build with Offlo</h3>
-      <p class="text-xs text-slate-400 max-w-md mx-auto mb-6">
-        Experience a 100% offline-first Kanban board built for high-velocity teams. Free with unlimited boards and collaborators.
+    <!-- Bottom CTA -->
+    <div class="mt-16 pt-8 border-t border-subtle p-6 rounded-2xl bg-[#0c0f15] border text-center">
+      <h3 class="text-lg font-bold text-white mb-2">Experience 100% Offline-First Speed</h3>
+      <p class="text-xs text-slate-400 max-w-md mx-auto mb-5 leading-relaxed">
+        Start managing your tasks without account friction, telemetry, or network latency.
       </p>
-      <div class="flex flex-wrap items-center justify-center gap-3">
-        <a href="/" class="px-5 py-2.5 rounded bg-blue-600 hover:bg-blue-500 text-white font-semibold text-xs tracking-wide transition">
-          Open Web App
+      <div class="flex items-center justify-center gap-3">
+        <a href="/" class="text-xs font-semibold px-4 py-2 rounded bg-white text-slate-900 hover:bg-slate-200 transition">
+          Launch Web App
         </a>
-        <a href="https://play.google.com/store/apps/details?id=com.techorbit.offlo" target="_blank" class="px-5 py-2.5 rounded border border-subtle bg-black hover:bg-slate-900 text-slate-300 font-semibold text-xs transition">
-          Download Android App (&lt;8 MB)
+        <a href="https://play.google.com/store/apps/details?id=com.techorbitpvt.offlo" target="_blank" rel="noopener" class="text-xs font-semibold px-4 py-2 rounded bg-blue-600 hover:bg-blue-500 text-white transition">
+          Install for Android
         </a>
       </div>
     </div>
   </main>
 
-  <footer class="border-t border-subtle bg-[#07090d] py-12 text-xs text-slate-500 text-center">
+  <footer class="border-t border-subtle bg-[#07090d] py-10 text-xs text-slate-500 text-center">
     <div class="max-w-4xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <span>© 2026 TechOrbit Pvt Ltd. Offlo is an independent software tool.</span>
-      <div class="flex items-center gap-6">
-        <a href="/" class="hover:text-slate-300">Web App</a>
+      <span>© 2026 TechOrbit Pvt Ltd. Built for high-velocity software engineering.</span>
+      <div class="flex items-center gap-5">
+        <a href="/blog" class="hover:text-slate-300">All Articles</a>
         <a href="/trello-alternative" class="hover:text-slate-300">Trello Alternative</a>
+        <a href="/offline-kanban" class="hover:text-slate-300">Offline Kanban</a>
         <a href="/agile-sprint-planner" class="hover:text-slate-300">Sprint Planner</a>
-        <a href="/blog" class="hover:text-slate-300">Blog Hub</a>
       </div>
     </div>
   </footer>
