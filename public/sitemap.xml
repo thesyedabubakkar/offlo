@@ -41,7 +41,7 @@
   <!-- Blog Hub & Daily Articles -->
   <url>
     <loc>https://offlo.techorbitpvt.com/blog</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
@@ -54,6 +54,18 @@
   <url>
     <loc>https://offlo.techorbitpvt.com/blog/escaping-the-saas-seat-trap-for-small-engineering-teams</loc>
     <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://offlo.techorbitpvt.com/blog/privacy-first-developer-tools-protecting-proprietary-roadmaps</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://offlo.techorbitpvt.com/blog/work-in-progress-limits-the-antidote-to-engineering-burnout</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
